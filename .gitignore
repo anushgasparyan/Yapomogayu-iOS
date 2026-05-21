@@ -1,0 +1,15 @@
+# Xcode
+DerivedData/
+.build/
+
+# Swift Package Manager
+Packages
+Package.resolved
+
+# User settings
+*.xcuserstate
+xcuserdata/
+
+# macOS
+.DS_Store
+
